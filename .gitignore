@@ -1,0 +1,8 @@
+.ipynb_checkpoints
+.DS_Store
+__pycache__
+project_embedder/vkr_mlm_model
+catboost_info
+skill_db_relax_20.json
+token_dist.json
+embeddings/
